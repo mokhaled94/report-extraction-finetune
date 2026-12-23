@@ -1,0 +1,12 @@
+# Small enough to train on a laptop CPU. Produces the results in results/.
+model: HuggingFaceTB/SmolLM2-135M-Instruct
+four_bit: false
+examples: 1200
+epochs: 1
+batch_size: 4
+gradient_accumulation: 2
+learning_rate: 5e-4
+lora_rank: 16
+lora_alpha: 32
+max_length: 512
+seed: 7

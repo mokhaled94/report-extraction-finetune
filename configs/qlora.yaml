@@ -1,0 +1,12 @@
+# 4-bit QLoRA for a 7B model on one NVIDIA GPU.
+model: Qwen/Qwen2.5-7B-Instruct
+four_bit: true
+examples: 4000
+epochs: 2
+batch_size: 8
+gradient_accumulation: 2
+learning_rate: 2e-4
+lora_rank: 16
+lora_alpha: 32
+max_length: 512
+seed: 7

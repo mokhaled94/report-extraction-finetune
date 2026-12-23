@@ -1,0 +1,45 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "train_examples": 1200,
+  "test_examples": 200,
+  "base": {
+    "valid_json": 0.0,
+    "exact_match": 0.0,
+    "finding_precision": 0.0,
+    "finding_recall": 0.0,
+    "finding_f1": 0.0,
+    "field_accuracy": {
+      "finding": 0.0,
+      "location": 0.0,
+      "status": 0.0,
+      "size_mm": 0.0
+    }
+  },
+  "fine_tuned": {
+    "valid_json": 1.0,
+    "exact_match": 0.085,
+    "finding_precision": 0.188,
+    "finding_recall": 0.188,
+    "finding_f1": 0.188,
+    "field_accuracy": {
+      "finding": 0.255,
+      "location": 0.878,
+      "status": 0.786,
+      "size_mm": 0.912
+    }
+  },
+  "fine_tuned_seen_vocabulary": {
+    "examples": 194,
+    "valid_json": 1.0,
+    "exact_match": 0.954,
+    "finding_precision": 0.98,
+    "finding_recall": 0.98,
+    "finding_f1": 0.98,
+    "field_accuracy": {
+      "finding": 0.99,
+      "location": 0.998,
+      "status": 0.996,
+      "size_mm": 0.984
+    }
+  }
+}
